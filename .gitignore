@@ -1,0 +1,48 @@
+# Node.js dependencies
+node_modules/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Python cache and virtual environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Playwright generated files
+playwright-report/
+test-results/
+playwright/.cache/
+playwright/.auth/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+.idea/
+
+# Personal documents and social media evidence
+section-c/social-proof/
+section-c/Q22_Professional_Portfolio.md
+section-c/Q23_Video_CV_Script.md
+
+# Video recordings
+*.mp4
+*.mov
+*.avi
+*.webm
+# Initial Playwright setup test
+/test.py
